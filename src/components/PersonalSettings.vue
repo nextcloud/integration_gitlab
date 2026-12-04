@@ -134,7 +134,7 @@
 			<div v-if="accounts.length > 0">
 				<NcSelect
 					:model-value="selectedAccount"
-					:input-label="t('integration_gitlab', 'Gitlab Account for Dashboard widget')"
+					:input-label="t('integration_gitlab', 'GitLab Account for Dashboard widget')"
 					:options="selectableAccounts"
 					@update:model-value="(value) => onConfigChanged(value?.id ?? 0, 'widget_account_id')" />
 
