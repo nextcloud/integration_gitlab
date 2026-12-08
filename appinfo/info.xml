@@ -2,9 +2,12 @@
 <info xmlns:xsi= "http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
     <id>integration_gitlab</id>
     <name>GitLab integration</name>
+    <name lang="ru">Интеграция с GitLab</name>
     <summary>Integration of GitLab software development management service</summary>
+    <summary lang="ru">Подключение GitLab к Nextcloud</summary>
     <description><![CDATA[GitLab integration provides a dashboard widget displaying your most important notifications
     and a unified search provider for repositories, issues and merge requests.]]></description>
+    <description lang="ru">Показывает важные уведомления GitLab в виджете панели Nextcloud и добавляет в общий поиск репозитории, задачи и запросы на слияние GitLab.</description>
     <version>6.0.0</version>
     <licence>agpl</licence>
     <author>Julien Veyssier</author>
