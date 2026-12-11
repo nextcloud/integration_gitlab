@@ -4,6 +4,24 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [6.1.0] - 2026-12-11
+
+### Added
+- Support for NC 36
+- audit logging
+
+### Changed
+- updated dependencies
+- Spell product and proper names correctly
+
+## [6.0.0] - 2026-08-05
+
+### Breaking changes
+- Drop support for Nextcloud 32-34
+
+### Changed
+- updated dependencies
+
 ## [5.0.0] - 2026-04-08
 
 ### Breaking changes
