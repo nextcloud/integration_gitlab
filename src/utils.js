@@ -2,6 +2,8 @@ import { generateUrl } from '@nextcloud/router'
 import axios from '@nextcloud/axios'
 import { showError } from '@nextcloud/dialogs'
 
+import '@nextcloud/dialogs/style.css'
+
 let mytimer = 0
 export function delay(callback, ms) {
 	return function() {
