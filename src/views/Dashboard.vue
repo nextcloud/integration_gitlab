@@ -29,6 +29,7 @@ import { generateUrl, imagePath } from '@nextcloud/router'
 import NcDashboardWidget from '@nextcloud/vue/components/NcDashboardWidget'
 import NcDashboardWidgetItem from '@nextcloud/vue/components/NcDashboardWidgetItem'
 import { showError } from '@nextcloud/dialogs'
+import '@nextcloud/dialogs/style.css'
 import { loadState } from '@nextcloud/initial-state'
 import moment from '@nextcloud/moment'
 
