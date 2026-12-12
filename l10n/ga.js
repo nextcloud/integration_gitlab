@@ -57,7 +57,6 @@ OC.L10N.register(
     "Enable searching for repositories" : "Cumasaigh cuardach do stórtha",
     "Enable searching for issues" : "Cumasaigh cuardach le haghaidh saincheisteanna",
     "Enable searching for merge requests" : "Cumasaigh cuardach le haghaidh iarratais chumaisc",
-    "Gitlab Account for Dashboard widget" : "Giuirléid Cuntas Gitlab don Deais",
     "Projects filter for widget" : "Scagaire tionscadal le haghaidh giuirléid",
     "Groups filter for widget" : "Scagaire grúpaí le haghaidh giuirléid",
     "No GitLab account connected" : "Níl aon chuntas GitLab nasctha",

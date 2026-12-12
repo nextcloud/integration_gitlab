@@ -57,7 +57,6 @@ OC.L10N.register(
     "Enable searching for repositories" : "Depolarda arama yapılabilsin",
     "Enable searching for issues" : "Sorunlarda arama yapılabilsin",
     "Enable searching for merge requests" : "Birleştirme isteklerinde arama yapılabilsin",
-    "Gitlab Account for Dashboard widget" : "Gitlab hesabı pano bileşeni ",
     "Projects filter for widget" : "Pano bileşeni için proje süzgeci",
     "Groups filter for widget" : "Pano bileşeni için grup süzgeci",
     "No GitLab account connected" : "Bağlı bir GitLab hesabı yok",

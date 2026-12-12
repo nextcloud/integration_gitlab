@@ -55,7 +55,6 @@
     "Enable searching for repositories" : "Suche nach Repositories aktivieren",
     "Enable searching for issues" : "Suche nach Issues aktivieren",
     "Enable searching for merge requests" : "Suche nach Merge-Requests aktivieren",
-    "Gitlab Account for Dashboard widget" : "GitLab-Konto für das Dashboard-Widget",
     "Projects filter for widget" : "Projektfilter für Widget",
     "Groups filter for widget" : "Gruppenfilter für Widget",
     "No GitLab account connected" : "Kein GitLab-Konto verbunden",

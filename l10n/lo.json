@@ -55,7 +55,6 @@
     "Enable searching for repositories" : "ເປີດໃຊ້ການຄົ້ນຫາຄັງເກັບຂໍ້ມູນ",
     "Enable searching for issues" : "ເປີດໃຊ້ການຄົ້ນຫາບັນຫາ",
     "Enable searching for merge requests" : "ເປີດໃຊ້ການຄົ້ນຫາຄຳຮ້ອງຂໍລວມລະຫັດ",
-    "Gitlab Account for Dashboard widget" : "ບັນຊີ GitLab ສຳລັບວິດເຈັດໃນໜ້າແດຊບອດ",
     "Projects filter for widget" : "ໂຕກອງໂປຣເຈັກສຳລັບວິດເຈັດ",
     "Groups filter for widget" : "ໂຕກອງກຸ່ມສຳລັບວິດເຈັດ",
     "No GitLab account connected" : "ບໍ່ມີບັນຊີ GitLab ທີ່ເຊື່ອມຕໍ່",

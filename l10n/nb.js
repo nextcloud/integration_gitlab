@@ -50,7 +50,6 @@ OC.L10N.register(
     "Enable searching for repositories" : "Aktiver søk etter repositorier",
     "Enable searching for issues" : "Aktiver søk etter problemer",
     "Enable searching for merge requests" : "Aktiver søk etter fletteforespørsler",
-    "Gitlab Account for Dashboard widget" : "Gitlab-konto for kontrollpanel-widget",
     "No GitLab account connected" : "Ingen GitLab-konto tilkoblet",
     "Error connecting to GitLab" : "Feil ved tilkobling til GitLab",
     "No GitLab notifications!" : "Ingen GitLab-varsler!",

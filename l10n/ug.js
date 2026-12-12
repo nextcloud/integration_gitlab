@@ -57,7 +57,6 @@ OC.L10N.register(
     "Enable searching for repositories" : "ئامبارلارنى ئىزدەشنى قوزغىتىڭ",
     "Enable searching for issues" : "مەسىلىلەرنى ئىزدەشنى قوزغىتىڭ",
     "Enable searching for merge requests" : "بىرلەشتۈرۈش تەلىپىنى ئىزدەشنى قوزغىتىڭ",
-    "Gitlab Account for Dashboard widget" : "باش تاختا كىچىك قورالىنىڭ Gitlab ھېساباتى",
     "Projects filter for widget" : "كىچىك قورال ئۈچۈن تۈر سۈزگۈچى",
     "Groups filter for widget" : "كىچىك قورال ئۈچۈن گۇرۇپپا سۈزگۈچى",
     "No GitLab account connected" : "GitLab ھېساباتى ئۇلانمىدى",

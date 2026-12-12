@@ -55,7 +55,6 @@
     "Enable searching for repositories" : "Aktivera sökning efter kodförråd",
     "Enable searching for issues" : "Aktivera sökning efter ärenden",
     "Enable searching for merge requests" : "Aktivera sökning efter merge-begäranden",
-    "Gitlab Account for Dashboard widget" : "GitLab-konto för widgeten på instrumentpanelen",
     "Projects filter for widget" : "Projektfilter för widget",
     "Groups filter for widget" : "Gruppfilter för widget",
     "No GitLab account connected" : "Inget GitLab-konto är anslutet",

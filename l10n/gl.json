@@ -55,7 +55,6 @@
     "Enable searching for repositories" : "Activar a busca de repositorios",
     "Enable searching for issues" : "Activar a busca de incidencias (issues)",
     "Enable searching for merge requests" : "Activar a busca de solicitudes de fusión (merge request)",
-    "Gitlab Account for Dashboard widget" : "Trebello da conta de Gitlab para o Taboleiro",
     "Projects filter for widget" : "Filtro de proxectos para o trebello",
     "Groups filter for widget" : "Filtro de grupos para o trebello",
     "No GitLab account connected" : "Non hai ningunha conta de GitLab conectada",

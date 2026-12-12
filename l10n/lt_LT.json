@@ -55,7 +55,6 @@
     "Enable searching for repositories" : "Įjungti saugyklų paiešką",
     "Enable searching for issues" : "Įgalinti problemų paiešką",
     "Enable searching for merge requests" : "Įjungti sujungimo prašymų paiešką",
-    "Gitlab Account for Dashboard widget" : "„GitLab“ paskyra, skirta informacijos suvestinės valdikliui",
     "Projects filter for widget" : "Projektų filtras valdikliui",
     "Groups filter for widget" : "Grupių filtras valdikliui",
     "No GitLab account connected" : "Nėra prijungta „GitLab“ paskyra",

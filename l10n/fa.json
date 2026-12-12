@@ -55,7 +55,6 @@
     "Enable searching for repositories" : "فعال‌سازی جستجوی مخازن",
     "Enable searching for issues" : "فعال‌سازی جستجوی issues",
     "Enable searching for merge requests" : "فعال‌سازی جستجوی درخواست‌های ادغام",
-    "Gitlab Account for Dashboard widget" : "حساب GitLab برای ویجت داشبورد",
     "Projects filter for widget" : "فیلتر پروژه‌ها برای ویجت",
     "Groups filter for widget" : "فیلتر گروه‌ها برای ویجت",
     "No GitLab account connected" : "هیچ حسابی به GitLab متصل نیست",

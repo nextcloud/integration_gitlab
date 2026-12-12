@@ -55,7 +55,6 @@
     "Enable searching for repositories" : "Wezesha utafutaji wa hazina",
     "Enable searching for issues" : "Wezesha utafutaji wa masuala",
     "Enable searching for merge requests" : "Wezesha utafutaji wa maombi ya kuunganisha",
-    "Gitlab Account for Dashboard widget" : "Akaunti ya Gitlab kwa wijeti ya Dashibodi",
     "Projects filter for widget" : "Kichujio cha miradi kwa wijeti",
     "Groups filter for widget" : "Vichujio vya vikundi vya wijeti",
     "No GitLab account connected" : "Hakuna akaunti ya GitLab iliyounganishwa",

@@ -57,7 +57,6 @@ OC.L10N.register(
     "Enable searching for repositories" : "Habilita la cerca de repositoris",
     "Enable searching for issues" : "Habilita la cerca d'incidències",
     "Enable searching for merge requests" : "Habilita la cerca de sol·licituds de fusió",
-    "Gitlab Account for Dashboard widget" : "Compte de GitLab per al giny del tauler de control",
     "Projects filter for widget" : "Filtre de projectes per al giny",
     "Groups filter for widget" : "Filtre de grups per al giny",
     "No GitLab account connected" : "No s'ha connectat cap compte de GitLab",

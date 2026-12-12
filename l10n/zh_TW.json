@@ -55,7 +55,6 @@
     "Enable searching for repositories" : "啟用倉庫搜尋",
     "Enable searching for issues" : "啟用搜尋議題",
     "Enable searching for merge requests" : "啟用搜尋合併請求",
-    "Gitlab Account for Dashboard widget" : "儀表板小工具的 GitLab 帳號",
     "Projects filter for widget" : "小工具的專案篩選條件",
     "Groups filter for widget" : "小工具的群組篩選條件",
     "No GitLab account connected" : "未連線至 GitLab 帳號",

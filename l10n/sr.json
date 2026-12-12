@@ -55,7 +55,6 @@
     "Enable searching for repositories" : "Укључи претрагу репозиторијума",
     "Enable searching for issues" : "Укључи претрагу проблема",
     "Enable searching for merge requests" : "Укључи претрагу захтева за спајање",
-    "Gitlab Account for Dashboard widget" : "Gitlab налог за виџет контролне табле",
     "Projects filter for widget" : "Филтер пројеката за виџет",
     "Groups filter for widget" : "Филтер група за виџет",
     "No GitLab account connected" : "Није повезан ниједан GitLab налог",

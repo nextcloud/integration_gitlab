@@ -57,7 +57,6 @@ OC.L10N.register(
     "Enable searching for repositories" : "Activează căutarea depozitelor",
     "Enable searching for issues" : "Activează căutarea issue-urilor",
     "Enable searching for merge requests" : "Activează căutarea merge request-urilor",
-    "Gitlab Account for Dashboard widget" : "Cont GitLab pentru widgetul din tabloul de bord",
     "Projects filter for widget" : "Filtru de proiecte pentru widget",
     "Groups filter for widget" : "Filtru de grupuri pentru widget",
     "No GitLab account connected" : "Niciun cont GitLab conectat",

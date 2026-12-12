@@ -57,7 +57,6 @@ OC.L10N.register(
     "Enable searching for repositories" : "Ενεργοποίηση αναζήτησης για αποθετήρια",
     "Enable searching for issues" : "Ενεργοποίηση αναζήτησης για ζητήματα",
     "Enable searching for merge requests" : "Ενεργοποίηση αναζήτησης για αιτήματα συγχώνευσης",
-    "Gitlab Account for Dashboard widget" : "Λογαριασμός GitLab για widget πίνακα ελέγχου",
     "Projects filter for widget" : "Φίλτρο έργων για widget",
     "Groups filter for widget" : "Φίλτρο ομάδων για widget",
     "No GitLab account connected" : "Δεν έχει συνδεθεί λογαριασμός GitLab",

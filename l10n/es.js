@@ -57,7 +57,6 @@ OC.L10N.register(
     "Enable searching for repositories" : "Activar la búsqueda de repositorios",
     "Enable searching for issues" : "Habilitar la búsqueda de tickets",
     "Enable searching for merge requests" : "Habilitar la búsqueda de solicitudes de fusión",
-    "Gitlab Account for Dashboard widget" : "Cuenta de GitLab para el Widget del Tablero",
     "Projects filter for widget" : "Filtro de proyectos para el widget",
     "Groups filter for widget" : "Filtro de grupos para el widget",
     "No GitLab account connected" : "No hay ninguna cuenta de GitLab conectada",
