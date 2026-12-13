@@ -57,6 +57,7 @@ OC.L10N.register(
     "Enable searching for repositories" : "Luba lähtekoodihoidlate otsimist",
     "Enable searching for issues" : "Luba otsingut veahalduses",
     "Enable searching for merge requests" : "Luba mestimispäringute otsimist",
+    "GitLab Account for Dashboard widget" : "GitLabi kasutajakonto Juhtpaneeli vidina jaoks",
     "Projects filter for widget" : "Projektide filter vidina jaoks",
     "Groups filter for widget" : "Gruppide filter vidina jaoks",
     "No GitLab account connected" : "Ühtegi GitLabi kaskutajakontot pole seotud",

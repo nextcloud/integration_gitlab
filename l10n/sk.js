@@ -57,6 +57,7 @@ OC.L10N.register(
     "Enable searching for repositories" : "Povoliť vyhľadávanie repozitárov",
     "Enable searching for issues" : "Povoliť vyhľadávanie problémov",
     "Enable searching for merge requests" : "Povoliť vyhľadávanie žiadostí o zlúčenie",
+    "GitLab Account for Dashboard widget" : "Účet GitLab pre widget nástenky",
     "Projects filter for widget" : "Filter projektov pre widget",
     "Groups filter for widget" : "Filter skupín pre widget",
     "No GitLab account connected" : "Nie je pripojený žiadny GitLab účet",
