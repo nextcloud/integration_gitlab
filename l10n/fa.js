@@ -1,9 +1,9 @@
 OC.L10N.register(
     "integration_gitlab",
     {
-    "Error getting OAuth access token. " : "خطا در دریافت توکن دسترسی OAuth",
+    "Error getting OAuth access token. " : "خطا در دریافت توکن دسترسی OAuth ",
     "Error during OAuth exchanges" : "خطا در تبادلات OAuth",
-    "GitLab To-Dos" : "کار‌های انجام‌نیذیر (To-Do) گیت‌لب",
+    "GitLab To-Dos" : "کارهای انجام‌دادنی (To-Do) گیت‌لب",
     "GitLab repositories, issues and merge requests" : "مخازن، ایشوها و درخواست‌های ادغام گیت‌لب",
     "GitLab issues" : "ایشوهای گیت‌لب",
     "GitLab merge requests" : "درخواست‌های ادغام گیت‌لب",
@@ -57,6 +57,7 @@ OC.L10N.register(
     "Enable searching for repositories" : "فعال‌سازی جستجوی مخازن",
     "Enable searching for issues" : "فعال‌سازی جستجوی issues",
     "Enable searching for merge requests" : "فعال‌سازی جستجوی درخواست‌های ادغام",
+    "GitLab Account for Dashboard widget" : "حساب GitLab برای ویجت داشبورد",
     "Projects filter for widget" : "فیلتر پروژه‌ها برای ویجت",
     "Groups filter for widget" : "فیلتر گروه‌ها برای ویجت",
     "No GitLab account connected" : "هیچ حسابی به GitLab متصل نیست",

@@ -57,6 +57,7 @@ OC.L10N.register(
     "Enable searching for repositories" : "تمكين البحث عن المستودعات repositories",
     "Enable searching for issues" : "تمكين البحث عن المسائل issues",
     "Enable searching for merge requests" : "تمكين البحث عن طلبات الدمج merge requests",
+    "GitLab Account for Dashboard widget" : "حساب GitLab لأداة لوحة المعلومات",
     "Projects filter for widget" : "عامل تصفية المشاريع للأداة",
     "Groups filter for widget" : "عامل تصفية المجموعات للأداة",
     "No GitLab account connected" : "لا يوجد حساب GitLab متصل",
