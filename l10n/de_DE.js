@@ -87,7 +87,7 @@ OC.L10N.register(
     "Comments" : "Kommentare",
     "Author" : "Autor",
     "Owner" : "Besitzer",
-    "Click to expand comment" : "Klicken, um den Kommentar zu erweitern",
+    "Click to expand comment" : "Klicken, um den Kommentar auszuklappen",
     "Failed to save GitLab OAuth state" : "GitLab OAuth-Status konnte nicht gespeichert werden"
 },
 "nplurals=2; plural=(n != 1);");
