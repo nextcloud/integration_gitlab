@@ -50,7 +50,7 @@ OC.L10N.register(
     "GitLab personal access token" : "GitLab 個人存取權杖",
     "Give the token the \"read_user\", \"read_api\" and \"read_repository\" permissions." : "授予權杖「read_user」、「read_api」與「read_repository」權限。",
     "Connect to GitLab using Personal Access Token" : "使用個人存取權杖連結至 GitLab",
-    "Connected to {url} as {displayname} ({name})" : "作為 {displayname}（{name}）連結至 {url} ",
+    "Connected to {url} as {displayname} ({name})" : "作為 {displayname}（{name}）連結至 {url}",
     "Remove account" : "刪除帳號",
     "Warning, everything you type in the search bar will be sent to GitLab." : "警告，您在搜尋列中輸入的所有東西都會傳送到 GitLab。",
     "Please use the External Sites app to add GitLab to your navigation bar:" : "請使用外部網站應用程式將 GitLab 新增至您的導覽列：",
