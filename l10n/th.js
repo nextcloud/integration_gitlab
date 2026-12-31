@@ -9,7 +9,7 @@ OC.L10N.register(
     "GitLab merge requests" : "merge request ของ GitLab",
     "GitLab repositories" : "คลังเก็บของ GitLab",
     "Bad HTTP method" : "เมธอด HTTP ไม่ถูกต้อง",
-    "Bad credentials" : "ข้อมูลรับรองไม่ถูกต้อง",
+    "Bad credentials" : "ข้อมูลประจำตัวไม่ถูกต้อง",
     "OAuth access token refused" : "โทเค็นการเข้าถึง OAuth ถูกปฏิเสธ",
     "Connected accounts" : "บัญชีที่เชื่อมต่อ",
     "GitLab integration" : "การผสานรวม GitLab",
