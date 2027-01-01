@@ -12,7 +12,7 @@
     "Connected accounts" : "Anslutna konton",
     "GitLab integration" : "GitLab-integration",
     "Integration of GitLab software development management service" : "Integrering med GitLabs tjänst för hantering av programvaruutveckling",
-    "GitLab integration provides a dashboard widget displaying your most important notifications\n    and a unified search provider for repositories, issues and merge requests." : "GitLab-integreringen tillhandahåller en widget på översikten som visar dina viktigaste aviseringar och en gemensam sökfunktion för kodförråd, ärenden och mergeförfrågningar.",
+    "GitLab integration provides a dashboard widget displaying your most important notifications\n    and a unified search provider for repositories, issues and merge requests." : "GitLab-integreringen tillhandahåller en widget på instrumentpanelen som visar dina viktigaste aviseringar\noch en gemensam sökfunktion för kodförråd, ärenden och merge-begäranden.",
     "GitLab admin options saved" : "Administratörsinställningarna för GitLab har sparats",
     "Failed to save GitLab admin options" : "Det gick inte att spara administratörsinställningarna för GitLab",
     "If you want to allow your Nextcloud users to use OAuth to authenticate to a GitLab instance of your choice, create an application in your GitLab settings and set the ID and secret here." : "Om du vill tillåta att dina Nextcloud-användare autentiserar sig med OAuth mot en valfri GitLab-instans skapar du en app i GitLab-inställningarna och anger dess ID och hemlighet här.",
